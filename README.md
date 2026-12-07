@@ -484,6 +484,26 @@ services:
       <img src="screenshots/quotes.png" alt="Quote of the Day" width="50%"/>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <b>📸 Project Screenshot 1</b><br/><br/>
+      <img src="screenshots/pic1.png" alt="Project Screenshot 1" width="100%"/>
+    </td>
+    <td align="center" width="50%">
+      <b>📸 Project Screenshot 2</b><br/><br/>
+      <img src="screenshots/pic2.png" alt="Project Screenshot 2" width="100%"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <b>📸 Project Screenshot 3</b><br/><br/>
+      <img src="screenshots/pic3.png" alt="Project Screenshot 3" width="100%"/>
+    </td>
+    <td align="center" width="50%">
+      <b>📸 Project Screenshot 4</b><br/><br/>
+      <img src="screenshots/pic4.png" alt="Project Screenshot 4" width="100%"/>
+    </td>
+  </tr>
 </table>
 
 ## 13. Configuration and Threshold Tuning
